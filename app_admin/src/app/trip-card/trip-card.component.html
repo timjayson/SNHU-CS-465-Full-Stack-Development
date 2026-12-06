@@ -1,0 +1,16 @@
+<div class="card">
+  <div class="card-body">
+    <h3 class="card-title">{{ trip.name }}</h3>
+
+    <p><strong>Trip Code:</strong> {{ trip.code }}</p>
+    <p><strong>Duration:</strong> {{ trip.length }}</p>
+    <p><strong>Resort:</strong> {{ trip.resort }}</p>
+    <p><strong>Price per Person:</strong> ${{ trip.perPerson }}</p>
+
+    <button type="button"
+        class="btn btn-primary mt-2"
+        (click)="onEdit()">
+  Edit Trip
+</button>
+  </div>
+</div>

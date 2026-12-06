@@ -1,0 +1,13 @@
+<h2>Travlr Getaways - Trip Listing</h2>
+
+<div *ngFor="let trip of trips">
+  <app-trip-card
+    [trip]="trip"
+    (editTrip)="selectTrip($event)">
+  </app-trip-card>
+  <hr>
+</div>
+
+<div *ngIf="selectedTripCode">
+  <app-edit-trip [tripCode]="selectedTripCode"></app-edit-trip>
+</div>

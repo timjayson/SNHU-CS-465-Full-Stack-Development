@@ -13,9 +13,12 @@ require('./app_api/models/db');
 
 var apiRouter = require('./app_api/routes/index');
 
-
+const cors = require('cors');
 
 var app = express();
+app.use(cors({
+  origin: 'http://localhost:4200'
+}));
 
 // view engine setup
 app.set('views', path.join(__dirname, 'app_server', 'views'));
