@@ -1,3 +1,14 @@
 import { Routes } from '@angular/router';
+import { TripListingComponent } from './trip-listing/trip-listing.component';
+import { LoginComponent } from './login/login.component';
 
-export const routes: Routes = [];
+export const routes: Routes = [
+  {
+    path: '',
+    component: TripListingComponent
+  },
+  {
+    path: 'login',
+    component: LoginComponent
+  }
+];

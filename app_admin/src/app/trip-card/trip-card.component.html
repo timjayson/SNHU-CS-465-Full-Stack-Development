@@ -8,6 +8,7 @@
     <p><strong>Price per Person:</strong> ${{ trip.perPerson }}</p>
 
     <button type="button"
+      *ngIf="isLoggedIn()"
         class="btn btn-primary mt-2"
         (click)="onEdit()">
   Edit Trip
