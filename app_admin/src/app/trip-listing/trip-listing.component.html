@@ -1,9 +1,16 @@
 <h2>Travlr Getaways - Trip Listing</h2>
 
+<div *ngIf="isLoggedIn()" style="margin: 15px 0;">
+  <a routerLink="/add-trip" class="btn btn-primary">
+    Add Trip
+  </a>
+</div>
+
 <div *ngFor="let trip of trips">
   <app-trip-card
     [trip]="trip"
-    (editTrip)="selectTrip($event)">
+    (editTrip)="selectTrip($event)"
+    (deleteTrip)="deleteTrip($event)">
   </app-trip-card>
   <hr>
 </div>

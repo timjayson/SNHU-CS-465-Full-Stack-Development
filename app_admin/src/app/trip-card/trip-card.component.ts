@@ -14,6 +14,7 @@ export class TripCardComponent {
   @Input() trip!: Trip;
 
   @Output() editTrip = new EventEmitter<string>();
+  @Output() deleteTrip = new EventEmitter<string>();
 
   constructor(
     private authenticationService: AuthenticationService
@@ -26,4 +27,14 @@ export class TripCardComponent {
   onEdit(): void {
     this.editTrip.emit(this.trip.code);
   }
+
+  onDelete(): void {
+  const confirmed = window.confirm(
+    `Are you sure you want to delete "${this.trip.name}"? This cannot be undone.`
+  );
+
+  if (confirmed) {
+    this.deleteTrip.emit(this.trip.code);
+  }
+}
 }

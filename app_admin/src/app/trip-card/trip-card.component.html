@@ -13,5 +13,14 @@
         (click)="onEdit()">
   Edit Trip
 </button>
+
+<button
+  type="button"
+  *ngIf="isLoggedIn()"
+  class="btn btn-danger mt-2 ms-2"
+  (click)="onDelete()">
+  Delete Trip
+</button>
+
   </div>
 </div>
